@@ -14,6 +14,16 @@ const modes = [
     color: 'purple',
   },
   {
+    key: 'palaces2',
+    path: '/palaces',
+    emoji: '🏛️',
+    title: 'Gedächtnispalast 2',
+    desc: 'Zweite Version: eigene Paläste mit eigenen Räumen und Loci',
+    table: 'palaces',
+    statLabel: 'Paläste',
+    color: 'teal',
+  },
+  {
     key: 'bmp',
     path: '/bmp',
     emoji: '🧠',
@@ -71,6 +81,14 @@ const colorMap = {
     shadow: 'hover:shadow-blue-500/20',
     stat: 'text-blue-400',
     statBg: 'bg-blue-500/10',
+  },
+  teal: {
+    border: 'border-b-teal-500',
+    hoverBorder: 'hover:border-teal-500/50',
+    hoverText: 'group-hover:text-teal-300',
+    shadow: 'hover:shadow-teal-500/20',
+    stat: 'text-teal-400',
+    statBg: 'bg-teal-500/10',
   },
   amber: {
     border: 'border-b-amber-500',
